@@ -1,0 +1,1 @@
+Universal Remote Pro v2. Device selector and connection workflow included. Actual control requires the target device's supported network/API protocol or a compatible IR/network hub.
